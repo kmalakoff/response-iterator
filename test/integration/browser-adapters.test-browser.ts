@@ -1,6 +1,6 @@
 import assert from 'assert';
 import responseIterator from 'response-iterator';
-import toText from '../lib/toText.ts';
+import toText from '../lib/to-text.ts';
 
 const hasAxiosBrowser = typeof Blob !== 'undefined' && typeof XMLHttpRequest !== 'undefined';
 

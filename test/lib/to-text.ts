@@ -1,4 +1,4 @@
-import decodeUTF8 from './decodeUTF8.ts';
+import decodeUTF8 from './decode-utf8.ts';
 
 function text(data: string, iterator: AsyncIterator<Uint8Array>) {
   return new Promise((resolve, reject) => {

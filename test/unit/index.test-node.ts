@@ -2,9 +2,9 @@ import assert from 'assert';
 import Pinkie from 'pinkie-promise';
 
 import responseIterator from 'response-iterator';
-import decodeUTF8 from '../lib/decodeUTF8.ts';
-import stringStream from '../lib/stringStream.node.ts';
-import toText from '../lib/toText.ts';
+import decodeUTF8 from '../lib/decode-utf8.ts';
+import stringStream from '../lib/string-stream.node.ts';
+import toText from '../lib/to-text.ts';
 
 const hasAsyncIterator = typeof Symbol !== 'undefined' && Symbol.asyncIterator;
 describe('response-iterator node', () => {

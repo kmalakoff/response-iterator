@@ -1,8 +1,8 @@
 import assert from 'assert';
 import responseIterator from 'response-iterator';
-import decodeUTF8 from '../lib/decodeUTF8.ts';
-import stringStream from '../lib/stringStream.browser.ts';
-import toText from '../lib/toText.ts';
+import decodeUTF8 from '../lib/decode-utf8.ts';
+import stringStream from '../lib/string-stream.browser.ts';
+import toText from '../lib/to-text.ts';
 
 const hasAsyncIterator = typeof Symbol !== 'undefined' && typeof Symbol.asyncIterator !== 'undefined';
 

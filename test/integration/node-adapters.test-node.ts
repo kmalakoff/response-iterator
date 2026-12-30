@@ -3,8 +3,8 @@ import assert from 'assert';
 import get from 'get-remote';
 
 import responseIterator from 'response-iterator';
-import decodeUTF8 from '../lib/decodeUTF8.ts';
-import toText from '../lib/toText.ts';
+import decodeUTF8 from '../lib/decode-utf8.ts';
+import toText from '../lib/to-text.ts';
 
 const [nodeMajor, nodeMinor, nodePatch] = process.versions.node.split('.').map(Number);
 const hasNodeFetch = nodeMajor >= 16 || (nodeMajor === 14 && (nodeMinor > 13 || (nodeMinor === 13 && nodePatch >= 1))) || (nodeMajor === 12 && nodeMinor >= 20);
